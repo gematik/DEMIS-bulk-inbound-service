@@ -1,6 +1,9 @@
 <div style="text-align:right"><img src="https://raw.githubusercontent.com/gematik/gematik.github.io/master/Gematik_Logo_Flag_With_Background.png" width="250" height="47" alt="gematik GmbH Logo"/> <br/> </div> <br/>
 
 # Release notes
+## Release 2.0.0
+- Added multi-plattform support
+
 ## Release 1.1.3
 - updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
 - updated spring-parent to 4.1.20

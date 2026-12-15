@@ -1,5 +1,4 @@
 vulnerabilities:
-
 misconfigurations:
   - id: KSV011
     statement: Runs with UID <= 10000 - User is 10000 in Dockerfile too
@@ -19,6 +18,14 @@ misconfigurations:
     statement: resource quota usage
   - id: KSV110
     statement: False Positive Namespace coming from stage-config
+  - id: KSV033
+    statement: gematik uses a private Google Artifact Registry
+  - id: KSV032
+    statement: gematik uses a private Google Artifact Registry
+  - id: KSV035
+    statement: gematik uses a private Google Artifact Registry
+  - id: KSV0125
+    statement: gematik uses a private Google Artifact Registry
 # Ignore single packages is temporarily not supported from BaseImage
 licenses:
   - id: GPL-2.0-only
