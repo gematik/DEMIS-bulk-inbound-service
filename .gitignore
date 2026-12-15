@@ -37,5 +37,15 @@ build/
 
 # SBOM
 **/sbom_docker_image*/
+**/sbom_docker_image*
+# Vulnerability and Misconfiguration Scan Reports
+**/*Misconfiguration-Scan-All.html
+**/*Vulnerability-Scan-All.html
 renovate.json
 
+# SBOM
+**/sbom_docker_image*/
+**/sbom_docker_image*
+# Vulnerability and Misconfiguration Scan Reports
+**/*Misconfiguration-Scan-All.html
+**/*Vulnerability-Scan-All.html
